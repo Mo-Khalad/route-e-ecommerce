@@ -383,7 +383,7 @@ h6 {
   overflow: hidden;
 }
 
-@media screen and (max-width: 567px) {
+@media screen and ( max-width:567px ) {
   .offcanvas {
     position: fixed !important;
     z-index: 9999999 !important;

@@ -9,13 +9,15 @@ const ProtectedRoute = ({ children }) => {
     if (children.type.name === "Login" || children.type.name === "Register" ) {
       return <Navigate to="../"/>
     }
-  }
-  
-  else{ 
-  if ( children.type.name === "ShowAllOrders" ) return <Navigate to="../"/>
    else return children
-  } return children
-
+  }
+  else if ( token === null ){
+    if ( children.type.name === "ShowAllOrders" || children.type.name==="Cart" ||
+     children.type.name==="Wishlist") {
+      return <Navigate to="../"/> }
+     else return children
+  } 
+  
 };
 
 export default ProtectedRoute;

@@ -31,6 +31,7 @@ const ProductList = ({ products, loading }) => {
                       <img
                         src={product.imageCover}
                         className="w-100"
+                        height={350}
                         alt={product.title}
                       />                   
                     </NavLink>

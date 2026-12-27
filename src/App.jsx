@@ -26,7 +26,12 @@ const router = createBrowserRouter([
       { path: "/", element: <Home /> },
       { path: "brands", element: <Brands /> },
       { path: "products", element: <Products /> },
-      { path: "cart", element: <Cart /> },
+      {
+        path: "cart", element: (
+          <ProtectedRoute>
+            <Cart />
+          </ProtectedRoute>)
+      },
       { path: "categories", element: <Categories /> },
       { path: "products/:id", element: <DetailsProduct /> },
       { path: "checkout", element: <CheckOut /> },
@@ -38,9 +43,15 @@ const router = createBrowserRouter([
           </ProtectedRoute>
         ),
       },
-      { path: "Wishlist", element: <Wishlist /> },
       {
-        path: "/login",
+        path: "Wishlist", element: (
+          <ProtectedRoute>
+            <Wishlist />
+          </ProtectedRoute>
+          ),
+      },
+      {
+        path: "login",
         element: (
           <ProtectedRoute>
             <Login />
@@ -48,7 +59,7 @@ const router = createBrowserRouter([
         ),
       },
       {
-        path: "/register",
+        path: "register",
         element: (
           <ProtectedRoute>
             <Register />

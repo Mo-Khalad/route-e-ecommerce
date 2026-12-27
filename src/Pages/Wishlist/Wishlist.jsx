@@ -8,7 +8,6 @@ const Wishlist = () => {
   const { addProductToCart , token} = useContext(CartContext);
   const { removeToWishlist , responsive , loading } = useContext(WishlistContext);
 
-
   if (!loading) {
     return (
       <div className={`${Style.WishlistCover}`}>
